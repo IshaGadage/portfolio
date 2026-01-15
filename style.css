@@ -1,0 +1,365 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden; /* stop body scroll */
+ background: linear-gradient(135deg, #1a153a, #932dce);
+  color: #030303;
+   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* LAYOUT */
+.container {
+   display: flex;
+  height: 100vh;
+  padding: 30px;
+  gap: 30px;
+  align-items: flex-start;
+  overflow-y: auto;   /* 👈 page scroll here */
+   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 280px;
+  background: linear-gradient(135deg, #342977, #932dce);
+  border-radius: 18px;
+  padding: 30px;
+  text-align: center;
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+.avatar img {
+  width: 120px;
+  height: 120px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+.sidebar h1 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.role {
+  color: #070707;
+  
+  font-size: 14px;
+  margin: 8px 0 20px;
+}
+
+.info p {
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.info a {
+  color: #facc15;
+  text-decoration: none;
+}
+
+/* MAIN */
+.content {
+  flex: 1;
+  background: linear-gradient(135deg, #7b37c9, #932dce);
+  border-radius: 18px;
+  padding: 25px;
+  overflow-y: auto;
+  min-height: 0;
+   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  
+}
+/* Chrome, Edge, Safari */
+.content::-webkit-scrollbar {
+  width: 6px;              /* thin */
+}
+
+.content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.content::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.6);  /* soft white */
+  border-radius: 10px;
+}
+
+.content::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+/* Firefox */
+.content {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,0.6) transparent;
+}
+
+
+.intro {
+  max-width: 900px;
+  margin-bottom: 40px;
+  color: #f8f3f3;
+  line-height: 1.6;
+   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h1{
+  color: rgb(0, 0, 0);
+}
+p{
+  color: rgb(10, 10, 10);
+}
+h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+ background: linear-gradient(140g #a23dca, #a672e0);
+  border-radius: 18px;
+  padding: 50px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #0f1011;
+  line-height: 1.6;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+/* NAVBAR */
+.navbar {
+  height: 70px;
+  background: #0f1115;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  border-bottom: 1px solid #1f2937;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #f1ebd2;
+}
+
+.nav-right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: #050505;
+  font-size: 20px;      /* medium size */
+  font-weight:bold;
+  letter-spacing: 0.3px;
+  transition: color 0.3s ease;
+   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.nav-right a:hover {
+  color: #ebe0b7;
+}
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;   /* space between cards */
+}
+
+.info-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 5px;
+  background: linear-gradient(139g #3c1e4d, #a672e0);
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+.info-card h4{
+  font-size: 12px;
+  color: #0f1011;
+  line-height: 1.6;
+  text-align: left;
+  margin-left: 10px;
+}
+
+.info-card p,
+.info-card a {
+  color: #111111;
+  margin: 0;
+   font-size: 14px;
+   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-decoration: none;
+}
+
+.icon {
+  font-size: 16px;
+}
+.info-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+.icon {
+  font-size: 19px;
+  color: #f8f9fa;
+}
+/* Timeline with dots */
+.timeline {
+  list-style: none;
+  padding-left: 0;
+  position: relative;
+}
+
+.timeline li {
+  margin: 20px 0;
+  padding-left: 30px;
+  position: relative;
+}
+
+.timeline li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px; /* center dot vertically with text */
+  width: 12px;
+  height: 12px;
+  background: #2d093d;
+  border-radius: 50%;
+}
+
+.timeline li::after {
+  content: '';
+  position: absolute;
+  left: 5px; /* center with dot */
+  top: 20px;
+  width: 2px;
+  height: 100%;
+  background: #4c0f64;
+}
+
+.timeline li:last-child::after {
+  display: none;
+}
+
+h2 {
+  margin-top: 30px;
+  color: #050505;
+}
+h3{
+  color: black;
+}
+/* conatct css*/
+.intro form {
+  width: 100%;
+ height:100%;
+  padding: 22px;
+  border-radius: 18px;
+  
+}
+.timeline li,
+.timeline li strong,
+.timeline li br {
+  color: black;
+}
+
+.timeline {
+  color: black;
+}
+
+h2 {
+  color: black;
+}
+
+/* name + email row */
+.row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.row input {
+  width: 100%;
+  height: 60px;
+  color: #030303;
+}
+
+/* inputs + textarea */
+.intro input,
+.intro textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #0a0a0a;
+  color: black;
+
+  /* not white background */
+  background: none;
+
+  font-size: 15px;
+ 
+}
+
+/* big message area */
+.intro textarea {
+  height: 350px;
+  margin-bottom: 10px;
+}
+
+/* focus */
+.intro input:focus,
+.intro textarea:focus {
+  border-color: #6B5CFF;
+  background: none;
+  outline: none;
+}
+
+/* button */
+.intro button {
+  width: 200px;
+  padding: 13px;
+  margin-left: 650px;
+  border: none;
+  border-radius: 12px;
+  background:none;
+  border: 1px solid #B8B1FF;
+  border-color: rgb(12, 11, 11);
+  color:black;
+  font-size: 16px;
+  font-weight: bold;
+}
+.intro input::placeholder,
+.intro textarea::placeholder {
+  color: black;
+  opacity: 1;
+}
+
